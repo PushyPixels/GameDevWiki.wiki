@@ -1,3 +1,3 @@
 Welcome to the GameDevWiki wiki!
 
-[Computer History](ComputerHistory)
+[Computer History](Computer History)
